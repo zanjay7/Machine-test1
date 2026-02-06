@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Employee List List</h1>
+    {%for i in employee%}
+    <h3>{{i.name}}</h3>
+    <h3>{{i.status}}</h3>
+    <h3>{{i.salary}}</h3>
+    <h3>{{i.id}}</h3>
+    <h3>{{i.department}}</h3>
+    <a href="{% url 'employee_delete' department.id %}">Delete</a>
+    <a href="{% url 'employee_update' department.id %}">Update</a>
+    {%endfor%}
+</body>
+</html>

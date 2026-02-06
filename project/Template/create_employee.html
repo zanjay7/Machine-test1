@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Create Employee</h1>
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" name="name" placeholder="Name">
+        <input type="text" name="employee_id" placeholder="ID">
+        <input type="text" name="status" placeholder="Status">
+        
+        
+
+        <select name="department" id="">
+            {% for i in employee%}
+            {{i.department}}
+            {% endfor %}
+        </select>
+        
+        
+        
+        <input type="text" name="salary" placeholder="Salary">
+
+        <button type="submit">Submit</button>
+        
+    </form>
+</body>
+</html>
